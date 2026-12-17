@@ -23,3 +23,10 @@ We propose a shared cloud space where students and instructors can upload, store
 3. Materials are organized by course and academic year.
 
    
+
+  
+## Access and Organization
+- Students can access course materials online.
+- Materials are organized by course.
+- Instructors can update uploaded materials.
+- Users can easily find the required study files.
